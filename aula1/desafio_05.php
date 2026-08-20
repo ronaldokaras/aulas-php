@@ -25,3 +25,4 @@ if ($cidade) {
     echo ". Você mora em " . $cidade;
 }
 ?>
+
